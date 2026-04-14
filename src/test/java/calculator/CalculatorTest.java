@@ -69,15 +69,17 @@ public class CalculatorTest {
     }
 
     @Test
-    public void testFactorial() {
-        Assert.assertEquals(1, calculator.factorial(0));
-        Assert.assertEquals(120, calculator.factorial(5));
-    }
+public void testFactorial() {
+    Assert.assertEquals(1, calculator.factorial(0));
+    Assert.assertEquals(1, calculator.factorial(1));
+    Assert.assertEquals(120, calculator.factorial(5));
+}
 
     @Test
     public void testFibbonacci() {
         Assert.assertEquals(0, calculator.fibbonacci(0));
         Assert.assertEquals(1, calculator.fibbonacci(1));
+        Assert.assertEquals(1, calculator.fibbonacci(2));
         Assert.assertEquals(5, calculator.fibbonacci(5));
     }
 
